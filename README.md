@@ -9,11 +9,11 @@ select text in any macOS app, press `⌘⌥⇧R`, and read one word at a time at
 fixed focal point. [saccade.dwe.dev](https://saccade.dwe.dev)
 
 ```sh
-brew install --cask --no-quarantine dwedigital/tap/saccade
+brew install --cask dwedigital/tap/saccade
 ```
 
-(`--no-quarantine` because the app is not yet notarized; without it macOS
-will ask you to allow the app in System Settings → Privacy & Security.)
+(The app is not yet notarized; the cask clears the macOS quarantine flag on
+install so it opens without Gatekeeper prompts.)
 
 Then grant the Accessibility permission on first use:
 System Settings → Privacy & Security → Accessibility → Saccade.

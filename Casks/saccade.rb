@@ -12,15 +12,21 @@ cask "saccade" do
 
   app "Saccade.app"
 
+  # The app is not yet notarized; Homebrew 6 removed --no-quarantine, so this
+  # personal-tap cask clears the quarantine flag itself (disclosed in caveats).
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Saccade.app"],
+                   sudo: false
+  end
+
   zap trash: [
     "~/Library/Application Support/saccade",
   ]
 
   caveats <<~EOS
-    Saccade is not yet signed or notarized. If macOS blocks it on first
-    launch, either reinstall with:
-      brew reinstall --cask --no-quarantine saccade
-    or allow it once via System Settings → Privacy & Security → Open Anyway.
+    Saccade is not yet signed or notarized; this cask removes the macOS
+    quarantine flag on install so the app opens without Gatekeeper prompts.
 
     The global hotkey (⌘⌥⇧R: speed-read the selected text in any app) needs
     the Accessibility permission:
