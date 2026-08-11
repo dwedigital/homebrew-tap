@@ -34,7 +34,9 @@ cask "saccade" do
 
     The global hotkey (⌘⌥⇧R: speed-read the selected text in any app) needs
     the Accessibility permission:
-      System Settings → Privacy & Security → Accessibility → enable Saccade
+    
+    System Settings → Privacy & Security → Accessibility → enable Saccade
+    
     Re-grant it after each update — the permission is tied to the build until
     the app is signed.
   EOS
