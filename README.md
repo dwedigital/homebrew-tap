@@ -9,8 +9,11 @@ select text in any macOS app, press `⌘⌥⇧R`, and read one word at a time at
 fixed focal point. [saccade.dwe.dev](https://saccade.dwe.dev)
 
 ```sh
-brew install --cask dwedigital/tap/saccade
+brew tap dwedigital/tap && brew trust dwedigital/tap
+brew install --cask saccade
 ```
+
+(Homebrew 6 requires trusting third-party taps once.)
 
 (The app is not yet notarized; the cask clears the macOS quarantine flag on
 install so it opens without Gatekeeper prompts.)
