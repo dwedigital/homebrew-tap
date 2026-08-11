@@ -21,4 +21,4 @@ install so it opens without Gatekeeper prompts.)
 Then grant the Accessibility permission on first use:
 System Settings → Privacy & Security → Accessibility → Saccade.
 
-Apple Silicon only for now.
+Universal build: Apple Silicon and Intel Macs.

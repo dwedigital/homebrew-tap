@@ -1,13 +1,12 @@
 cask "saccade" do
-  version "0.1.4"
-  sha256 "5cdfd9861e060821e636690244813d855d2cbf74c46e2e6188f69c2d5fab58b7"
+  version "0.1.5"
+  sha256 "715b1e3b083d3180095140363cea5e4b8b1605571d6eb4ace160efc2751dbf15"
 
-  url "https://saccade.dwe.dev/download/Saccade-#{version}-arm64.zip"
+  url "https://saccade.dwe.dev/download/Saccade-#{version}-universal.zip"
   name "Saccade"
   desc "System-wide Spritz-style RSVP speed reader — the red-letter speed reader"
   homepage "https://saccade.dwe.dev"
 
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Saccade.app"
