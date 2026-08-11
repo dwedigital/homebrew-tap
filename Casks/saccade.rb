@@ -12,6 +12,10 @@ cask "saccade" do
 
   app "Saccade.app"
 
+  # Quit the running instance on upgrade/uninstall — otherwise the old
+  # process keeps running from the deleted bundle and "nothing changes".
+  uninstall quit: "com.dwedigital.saccade"
+
   # The app is not yet notarized; Homebrew 6 removed --no-quarantine, so this
   # personal-tap cask clears the quarantine flag itself (disclosed in caveats).
   postflight do
