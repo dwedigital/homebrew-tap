@@ -1,6 +1,6 @@
 cask "saccade" do
-  version "0.1.10"
-  sha256 "5f606670c9ceccc7c962cf184d7b5c869f9443bd399f09dfac5bc5e67371250f"
+  version "0.1.11"
+  sha256 "f35a3c661066a6ec18f94b4b501a40ac7f41d38bef59e3e6730d2a5ff21eca1e"
 
   url "https://saccade.dwe.dev/download/Saccade-#{version}-universal.zip"
   name "Saccade"
@@ -36,7 +36,7 @@ cask "saccade" do
     
     System Settings → Privacy & Security → Accessibility → enable Saccade
     
-    Re-grant it after each update — the permission is tied to the build until
-    the app is signed.
+    Since 0.1.11 the app is signed with a stable identity, so this grant
+    survives upgrades — you only do it once.
   EOS
 end
