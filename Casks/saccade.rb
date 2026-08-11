@@ -1,6 +1,6 @@
 cask "saccade" do
-  version "0.1.9"
-  sha256 "d4489523362684d335f809482b8205a66d5351d4a25271ae0c7775994c6798f4"
+  version "0.1.10"
+  sha256 "5f606670c9ceccc7c962cf184d7b5c869f9443bd399f09dfac5bc5e67371250f"
 
   url "https://saccade.dwe.dev/download/Saccade-#{version}-universal.zip"
   name "Saccade"
